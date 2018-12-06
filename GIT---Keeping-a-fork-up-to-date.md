@@ -1,6 +1,6 @@
 ### 1. Clone your fork:
 
-git clone https://github.com/backappspace/sindicatura-acapulco.git
+    git clone https://github.com/backappspace/sindicatura-acapulco.git
 
 ### 2. Add remote from original repository in your forked repository:
 
